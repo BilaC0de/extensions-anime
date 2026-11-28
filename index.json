@@ -4340,19 +4340,19 @@
         "name": "AnimeUnity",
         "packageName": "eu.kanade.tachiyomi.animeextension.it.animeunity",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-it.animeunity-v14.10.apk",
+          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-it.animeunity-v16.11.apk",
           "iconUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/icon/eu.kanade.tachiyomi.animeextension.it.animeunity.png"
         },
-        "extensionLib": "14",
-        "versionCode": "10",
-        "versionName": "14.10",
+        "extensionLib": "16",
+        "versionCode": "11",
+        "versionName": "16.11",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "7762808921754601430",
             "name": "AnimeUnity",
             "language": "it",
-            "homeUrl": "https://www.animeunity.so"
+            "homeUrl": "https://animeunity.cx"
           }
         ]
       },
