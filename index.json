@@ -4657,6 +4657,26 @@
         ]
       },
       {
+        "name": "AnimesFHD",
+        "packageName": "eu.kanade.tachiyomi.animeextension.pt.animesfhd",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-pt.animesfhd-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/icon/eu.kanade.tachiyomi.animeextension.pt.animesfhd.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "6048846597387652068",
+            "name": "AnimesFHD",
+            "language": "pt-BR",
+            "homeUrl": "https://animesfhd.net"
+          }
+        ]
+      },
+      {
         "name": "Animes Online CC",
         "packageName": "eu.kanade.tachiyomi.animeextension.pt.animesonlinecc",
         "resources": {
