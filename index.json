@@ -109,15 +109,35 @@
         ]
       },
       {
+        "name": "4KHDHub",
+        "packageName": "eu.kanade.tachiyomi.animeextension.all.fourkhdhub",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-all.fourkhdhub-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/icon/eu.kanade.tachiyomi.animeextension.all.fourkhdhub.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "3182148692117841976",
+            "name": "4KHDHub",
+            "language": "all",
+            "homeUrl": "https://4khdhub.one"
+          }
+        ]
+      },
+      {
         "name": "Google Drive",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.googledrive",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-all.googledrive-v14.19.apk",
+          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-all.googledrive-v16.19.apk",
           "iconUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/icon/eu.kanade.tachiyomi.animeextension.all.googledrive.png"
         },
-        "extensionLib": "14",
+        "extensionLib": "16",
         "versionCode": "19",
-        "versionName": "14.19",
+        "versionName": "16.19",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -564,12 +584,12 @@
         "name": "NetMirror",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.netmirror",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-all.netmirror-v16.2.apk",
+          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-all.netmirror-v16.3.apk",
           "iconUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/icon/eu.kanade.tachiyomi.animeextension.all.netmirror.png"
         },
         "extensionLib": "16",
-        "versionCode": "2",
-        "versionName": "16.2",
+        "versionCode": "3",
+        "versionName": "16.3",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -708,37 +728,53 @@
         "name": "RouVideo",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.rouvideo",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-all.rouvideo-v14.16.apk",
+          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-all.rouvideo-v16.16.apk",
           "iconUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/icon/eu.kanade.tachiyomi.animeextension.all.rouvideo.png"
         },
-        "extensionLib": "14",
+        "extensionLib": "16",
         "versionCode": "16",
-        "versionName": "14.16",
+        "versionName": "16.16",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
             "id": "7323052797979930552",
             "name": "\u8089\u8996\u983b",
             "language": "all",
-            "homeUrl": "https://rou.video/home"
+            "homeUrl": "https://rou.video/home",
+            "mirrorUrls": [
+              "https://rou.video/home",
+              "https://rouvb2.xyz/home"
+            ]
           },
           {
             "id": "6055459097979921364",
             "name": "\u8089\u8996\u983b",
             "language": "zh",
-            "homeUrl": "https://rou.video/home"
+            "homeUrl": "https://rou.video/home",
+            "mirrorUrls": [
+              "https://rou.video/home",
+              "https://rouvb2.xyz/home"
+            ]
           },
           {
             "id": "1757861758959207324",
             "name": "\u8089\u8996\u983b",
             "language": "en",
-            "homeUrl": "https://rou.video/home"
+            "homeUrl": "https://rou.video/home",
+            "mirrorUrls": [
+              "https://rou.video/home",
+              "https://rouvb2.xyz/home"
+            ]
           },
           {
             "id": "8210438569455151012",
             "name": "\u8089\u8996\u983b",
             "language": "vi",
-            "homeUrl": "https://rou.video/home"
+            "homeUrl": "https://rou.video/home",
+            "mirrorUrls": [
+              "https://rou.video/home",
+              "https://rouvb2.xyz/home"
+            ]
           }
         ]
       },
@@ -960,12 +996,12 @@
         "name": "YFantasy",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.yfantasy",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-all.yfantasy-v16.4.apk",
+          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-all.yfantasy-v16.5.apk",
           "iconUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/icon/eu.kanade.tachiyomi.animeextension.all.yfantasy.png"
         },
         "extensionLib": "16",
-        "versionCode": "4",
-        "versionName": "16.4",
+        "versionCode": "5",
+        "versionName": "16.5",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -1165,19 +1201,19 @@
         "name": "FASELHD",
         "packageName": "eu.kanade.tachiyomi.animeextension.ar.faselhd",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-ar.faselhd-v14.32.apk",
+          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-ar.faselhd-v16.32.apk",
           "iconUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/icon/eu.kanade.tachiyomi.animeextension.ar.faselhd.png"
         },
-        "extensionLib": "14",
+        "extensionLib": "16",
         "versionCode": "32",
-        "versionName": "14.32",
+        "versionName": "16.32",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "1378291029586884571",
             "name": "\u0641\u0627\u0635\u0644 \u0627\u0639\u0644\u0627\u0646\u064a",
             "language": "ar",
-            "homeUrl": "https://www.faselhds.biz"
+            "homeUrl": "https://www.faselhd.cc"
           }
         ]
       },
@@ -1342,6 +1378,26 @@
         ]
       },
       {
+        "name": "Fojik",
+        "packageName": "eu.kanade.tachiyomi.animeextension.bn.fojik",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-bn.fojik-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/icon/eu.kanade.tachiyomi.animeextension.bn.fojik.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "2076164030475023198",
+            "name": "Fojik",
+            "language": "bn",
+            "homeUrl": "https://fojik.site"
+          }
+        ]
+      },
+      {
         "name": "Bijoy",
         "packageName": "eu.kanade.tachiyomi.animeextension.bn.jellyfinbijoy",
         "resources": {
@@ -1465,12 +1521,12 @@
         "name": "AniWorld",
         "packageName": "eu.kanade.tachiyomi.animeextension.de.aniworld",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-de.aniworld-v14.43.apk",
+          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-de.aniworld-v16.43.apk",
           "iconUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/icon/eu.kanade.tachiyomi.animeextension.de.aniworld.png"
         },
-        "extensionLib": "14",
+        "extensionLib": "16",
         "versionCode": "43",
-        "versionName": "14.43",
+        "versionName": "16.43",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1598,6 +1654,26 @@
             "name": "Serienstream",
             "language": "de",
             "homeUrl": "https://serienstream.to"
+          }
+        ]
+      },
+      {
+        "name": "AniChan",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.anichan",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-en.anichan-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/icon/eu.kanade.tachiyomi.animeextension.en.anichan.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1376941743793088814",
+            "name": "AniChan",
+            "language": "en",
+            "homeUrl": "https://anichan.to"
           }
         ]
       },
@@ -1852,6 +1928,26 @@
         ]
       },
       {
+        "name": "Animesalt",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.animesalt",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-en.animesalt-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/icon/eu.kanade.tachiyomi.animeextension.en.animesalt.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "2506580508258452219",
+            "name": "AnimeSalt",
+            "language": "en",
+            "homeUrl": "https://animesalt.me"
+          }
+        ]
+      },
+      {
         "name": "AnimeSogo",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.animesogo",
         "resources": {
@@ -1928,6 +2024,26 @@
             "name": "AnimeToki",
             "language": "en",
             "homeUrl": "https://animetoki.com"
+          }
+        ]
+      },
+      {
+        "name": "Animostream",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.animostream",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-en.animostream-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/icon/eu.kanade.tachiyomi.animeextension.en.animostream.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "4342025866776215131",
+            "name": "Animostream",
+            "language": "en",
+            "homeUrl": "https://www.animostream.xyz"
           }
         ]
       },
@@ -2094,6 +2210,26 @@
             "name": "DonghuaStream",
             "language": "en",
             "homeUrl": "https://donghuastream.org"
+          }
+        ]
+      },
+      {
+        "name": "Dramanice",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.dramanice",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-en.dramanice-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/icon/eu.kanade.tachiyomi.animeextension.en.dramanice.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "4845587833704076862",
+            "name": "Dramanice",
+            "language": "en",
+            "homeUrl": "https://dramanice.cl"
           }
         ]
       },
@@ -2520,12 +2656,12 @@
         "name": "Re:ANIME",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.reanime",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-en.reanime-v16.21.apk",
+          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-en.reanime-v16.22.apk",
           "iconUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/icon/eu.kanade.tachiyomi.animeextension.en.reanime.png"
         },
         "extensionLib": "16",
-        "versionCode": "21",
-        "versionName": "16.21",
+        "versionCode": "22",
+        "versionName": "16.22",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -3275,12 +3411,12 @@
         "name": "LaMovie",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.lamovie",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-es.lamovie-v14.32.apk",
+          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-es.lamovie-v16.32.apk",
           "iconUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/icon/eu.kanade.tachiyomi.animeextension.es.lamovie.png"
         },
-        "extensionLib": "14",
+        "extensionLib": "16",
         "versionCode": "32",
-        "versionName": "14.32",
+        "versionName": "16.32",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3701,19 +3837,19 @@
         "name": "Anime-Sama",
         "packageName": "eu.kanade.tachiyomi.animeextension.fr.animesama",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-fr.animesama-v16.35.apk",
+          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-fr.animesama-v16.36.apk",
           "iconUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/icon/eu.kanade.tachiyomi.animeextension.fr.animesama.png"
         },
         "extensionLib": "16",
-        "versionCode": "35",
-        "versionName": "16.35",
+        "versionCode": "36",
+        "versionName": "16.36",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "6170936930338275444",
             "name": "Anime-Sama",
             "language": "fr",
-            "homeUrl": "https://anime-sama.to"
+            "homeUrl": "https://anime-sama.tv"
           }
         ]
       },
