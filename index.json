@@ -1036,12 +1036,12 @@
         "name": "Anime Blkom",
         "packageName": "eu.kanade.tachiyomi.animeextension.ar.animeblkom",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-ar.animeblkom-v16.32.apk",
+          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-ar.animeblkom-v16.33.apk",
           "iconUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/icon/eu.kanade.tachiyomi.animeextension.ar.animeblkom.png"
         },
         "extensionLib": "16",
-        "versionCode": "32",
-        "versionName": "16.32",
+        "versionCode": "33",
+        "versionName": "16.33",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1081,12 +1081,12 @@
         "name": "Animerco",
         "packageName": "eu.kanade.tachiyomi.animeextension.ar.animerco",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-ar.animerco-v16.63.apk",
+          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-ar.animerco-v16.64.apk",
           "iconUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/icon/eu.kanade.tachiyomi.animeextension.ar.animerco.png"
         },
         "extensionLib": "16",
-        "versionCode": "63",
-        "versionName": "16.63",
+        "versionCode": "64",
+        "versionName": "16.64",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1181,12 +1181,12 @@
         "name": "Egy Dead",
         "packageName": "eu.kanade.tachiyomi.animeextension.ar.egydead",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-ar.egydead-v16.33.apk",
+          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-ar.egydead-v16.34.apk",
           "iconUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/icon/eu.kanade.tachiyomi.animeextension.ar.egydead.png"
         },
         "extensionLib": "16",
-        "versionCode": "33",
-        "versionName": "16.33",
+        "versionCode": "34",
+        "versionName": "16.34",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1928,15 +1928,15 @@
         ]
       },
       {
-        "name": "Animesalt",
+        "name": "Animesalt (Unoriginal)",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.animesalt",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-en.animesalt-v16.1.apk",
+          "apkUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/apk/aniyomi-en.animesalt-v16.2.apk",
           "iconUrl": "https://raw.githubusercontent.com/BilaC0de/extensions-anime/refs/heads/repo-anime/icon/eu.kanade.tachiyomi.animeextension.en.animesalt.png"
         },
         "extensionLib": "16",
-        "versionCode": "1",
-        "versionName": "16.1",
+        "versionCode": "2",
+        "versionName": "16.2",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
